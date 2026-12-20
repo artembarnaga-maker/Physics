@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Физика/Физика.vcxproj" Id="2f70319d-87bb-4879-8745-9dac151bda2c" />
+</Solution>
